@@ -9,3 +9,8 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 .python-version
+archive.zip
+archive/my_reviews_2025.csv
+archive/my_reviews_2026.csv
+master_reviews.csv
+master_reviews_sentiment.csv
